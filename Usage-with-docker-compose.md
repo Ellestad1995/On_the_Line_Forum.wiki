@@ -1,5 +1,10 @@
 How to use docker-compose to run this app
 
+prerequisites:
+docker
+docker-compose
+
+
 Start the app:
 ```bash
 cd On_the_Line_Forum/
