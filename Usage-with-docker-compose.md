@@ -18,7 +18,7 @@ sudo docker-compose rm
 ```
 
 
-Misc:
-```bash
-
+Misc / tmp:
+```txt
+Change the db-IP to "db"
 ```
