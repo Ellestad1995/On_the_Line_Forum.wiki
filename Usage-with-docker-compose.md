@@ -1,8 +1,8 @@
 How to use docker-compose to run this app
 
 prerequisites:
-docker
-docker-compose
+* docker
+* docker-compose
 
 
 Start the app:
