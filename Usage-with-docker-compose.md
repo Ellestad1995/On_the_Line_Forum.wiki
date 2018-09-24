@@ -2,7 +2,7 @@ How to use docker-compose to run this app
 
 prerequisites:
 * docker
-* docker-compose
+* docker-compose (version > 1.12)
 
 
 Start the app:
