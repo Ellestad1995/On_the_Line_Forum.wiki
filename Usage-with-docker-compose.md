@@ -12,7 +12,7 @@ sudo docker-compose build
 sudo docker-compose up
 echo "You are good to go"
 ```
-Stop the app / this makes the app reinitialise the database creation
+Stop the app / this makes the docker machine recreate the database
 ```bash
 sudo docker-compose stop
 sudo docker-compose rm
