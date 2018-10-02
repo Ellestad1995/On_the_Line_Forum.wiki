@@ -11,6 +11,7 @@ cd On_the_Line_Forum/
 sudo docker-compose build
 sudo docker-compose up
 ```
+Wait for one minute
 The forum can now be found at this [URL](http://127.0.0.1:5000/)
 <br>
 <br>
