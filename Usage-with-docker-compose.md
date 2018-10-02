@@ -10,8 +10,11 @@ Start the app:
 cd On_the_Line_Forum/
 sudo docker-compose build
 sudo docker-compose up
-echo "You are good to go"
 ```
+The forum can now be found at this [URL](http://127.0.0.1:5000/)
+<br>
+<br>
+
 Stop the app / this makes the docker machine recreate the database
 ```bash
 sudo docker-compose stop
