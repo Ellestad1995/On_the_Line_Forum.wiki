@@ -1,13 +1,12 @@
 How to use docker-compose to run this app
 
 prerequisites:
-* docker
-* docker-compose (version > 1.12)
+* docker                          --> [Here](https://docs.docker.com/install/)
+* docker-compose (version > 1.12) --> [Here](https://docs.docker.com/compose/install/)
 
 
 Start the app:
 ```bash
-Change the db-IP to "db" in bacend/src/db.py
 cd On_the_Line_Forum/
 sudo docker-compose build
 sudo docker-compose up
