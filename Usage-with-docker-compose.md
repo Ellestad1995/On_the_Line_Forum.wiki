@@ -6,6 +6,7 @@ prerequisites:
 
 
 Start the app:
+(make sure docker is running)
 ```bash
 cd On_the_Line_Forum/
 sudo docker-compose build
